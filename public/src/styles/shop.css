@@ -1,6 +1,3 @@
-/* loads after main.css - only what products.html and product.html add */
-
-/* whole card clickable through the name link */
 .card {
     position: relative;
 }

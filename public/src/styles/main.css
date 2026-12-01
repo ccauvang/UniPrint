@@ -11,7 +11,6 @@
     --transition: 0.25s cubic-bezier(0.22, 1, 0.36, 1);
     --shadow-hover: 0 8px 24px rgba(0, 62, 170, 0.18);
     --shell: 1120px;
-    /* gutter that lines header, banner and footer up with the product grid edge */
     --edge: max(13px, calc(50% - var(--shell) / 2 + 10px));
 }
 

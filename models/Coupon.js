@@ -6,8 +6,7 @@ const couponSchema = new mongoose.Schema({
     discountType: { type: String, enum: ['percent', 'fixed'], required: true },
     discountValue: { type: Number, required: true, min: 0 },
     minOrderValue: { type: Number, default: 0, min: 0 },
-    // empty = unlimited
-    usageLimit: { type: Number, min: 1 },
+    usageLimit: { type: Number, min: 1 }, // empty = unlimited
     usedCount: { type: Number, default: 0, min: 0 },
     startDate: Date,
     endDate: Date,

@@ -120,7 +120,7 @@ if (user) {
     box.appendChild(a);
 }
 
-// 2-level nav - same behaviour as app.js: aria-expanded drives the css, hover/click/esc only flip it
+// 2-level nav - same behavior as app.js: aria-expanded drives the css, hover/click/esc only flip it
 const nav = $('mainNav');
 const menuBtn = $('menuBtn');
 const hoverNav = matchMedia('(min-width: 701px) and (hover: hover)');
@@ -171,7 +171,11 @@ function setCartBadge(n) {
 }
 
 async function loadCartBadge() {
-    if (!token) { setCartBadge(0); return; }
+    if (!token) {
+        setCartBadge(0);
+        return;
+    }
+    
     try {
         setCartBadge((await api('/cart/count')).cartCount || 0);
     } catch {
